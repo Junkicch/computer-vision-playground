@@ -1,0 +1,6 @@
+vc/
+.ipynb_checkpoints/
+*.task
+*.pth
+.env
+__pycache__/
